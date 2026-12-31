@@ -1,0 +1,12 @@
+# Build e objetos
+build/
+*.o
+*.d
+
+# Banco SQLite (e arquivos gerados pelo modo WAL)
+*.db
+*.db-wal
+*.db-shm
+
+# Ferramentas de editor (gerado pelo bear)
+compile_commands.json
